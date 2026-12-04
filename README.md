@@ -128,7 +128,7 @@ const fernando = {
 ## 📅 Contribution Activity
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/7E22CE/ferrnd" width="100%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph-pi.vercel.app/graph?username=ferrnd&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=7E22CE&line=7E22CE&point=ffffff&area=true&area_color=7E22CE" alt="Contribution Graph" />
 </div>
 
 ---
