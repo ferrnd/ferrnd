@@ -56,6 +56,7 @@ I care about software that is small, fast and easy to read, and I like owning a 
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,prisma,postgres,nextjs,react,kotlin,cs,python,git,linux,figma&perline=14" />
+  <img src="assets/claude.svg" width="48" title="Claude" />
 </p>
 
 ### Stats
