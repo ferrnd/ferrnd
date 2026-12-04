@@ -11,22 +11,22 @@
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=3500&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Fernando+%F0%9F%91%8B;Full+Stack+%26+Mobile+Developer;SENAI+Tech+Student+%F0%9F%8E%93;AI+%26+Automation+Enthusiast+%F0%9F%A4%96;Always+building+something+new+%F0%9F%9A%80;¡Bienvenido+a+mi+perfil!;ようこそ!+%F0%9F%87%AF%F0%9F%87%B5;Добро+пожаловать!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Fernando+%F0%9F%91%8B;Full+Stack+%26+Mobile+Developer;SENAI+Tech+Student+%F0%9F%8E%93;AI+%26+Automation+Enthusiast+%F0%9F%A4%96;Always+building+something+new+%F0%9F%9A%80;¡Bienvenido+a+mi+perfil!;ようこそ!+%F0%9F%87%AF%F0%9F%87%B5;Добро+пожаловать!" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/ZqrhbRavnTEAAAAC/naruto-naruto-uzumaki.gif" width="500" alt="Naruto GIF" />
+  <img src="assets/sasuke-uchiha_ascii.gif" width="500" alt="Sasuke ASCII" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/fernando-santos-a548a4349/">
-    <img src="https://img.shields.io/badge/LinkedIn-Fernando%20Santos-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" />
+    <img src="https://img.shields.io/badge/LinkedIn-Fernando%20Santos-7C3AED?logo=linkedin&logoColor=white&style=for-the-badge" />
   </a>
   <a href="https://www.instagram.com/fferrnd/">
-    <img src="https://img.shields.io/badge/Instagram-@fferrnd-E4405F?logo=instagram&logoColor=white&style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Instagram-@fferrnd-9333EA?logo=instagram&logoColor=white&style=for-the-badge" />
   </a>
   <a href="mailto:evencio.tech@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-evencio.tech@gmail.com-D14836?logo=gmail&logoColor=white&style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Gmail-evencio.tech@gmail.com-6D28D9?logo=gmail&logoColor=white&style=for-the-badge" />
   </a>
 </p>
 
@@ -51,7 +51,7 @@ const fernando = {
 };
 ```
 
-<img align="right" src="https://media1.tenor.com/m/yQTzA3S-UxYAAAAC/naruto-naruto-dance.gif" width="210" alt="Coding GIF" />
+<img align="right" src="assets/sasuke_ascii.gif" width="210" alt="Sasuke ASCII" />
 
 - 🎓 Studying **Systems Development** at **SENAI** (2025–2026)
 - 🧠 Enthusiast of **Generative AI** & agile methodologies
@@ -93,7 +93,7 @@ const fernando = {
 
 <p align="left">
   <img src="https://img.shields.io/badge/Generative%20AI-Enthusiast-blueviolet?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-Learning-00BFFF?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-Learning-A855F7?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
 
 ---
@@ -104,7 +104,7 @@ const fernando = {
 
 
 
-  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=ferrnd&show_icons=true&theme=transparent&hide_border=true" height="180" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=ferrnd&show_icons=true&theme=transparent&title_color=a855f7&icon_color=c084fc&text_color=e9d5ff&hide_border=true" height="180" alt="GitHub Stats" />
 
 
 
@@ -115,20 +115,20 @@ const fernando = {
 
 <div align="center">
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ferrnd&theme=transparent&hide_border=true" height="180" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ferrnd&theme=transparent&ring=a855f7&fire=c084fc&currStreakLabel=a855f7&hide_border=true" height="180" alt="GitHub Streak" />
 
 </div>
 
 <div align="center">
 
- <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=ferrnd&layout=compact&theme=transparent&hide_border=true" height="200" alt="Top Languages" />
+ <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=ferrnd&layout=compact&theme=transparent&title_color=a855f7&icon_color=c084fc&text_color=e9d5ff&hide_border=true" height="200" alt="Top Languages" />
  
  </div>
 
 ## 📅 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ferrnd&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00BFFF&line=00BFFF&point=ffffff&area=true&area_color=00BFFF" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ferrnd&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A855F7&line=A855F7&point=ffffff&area=true&area_color=A855F7" alt="Contribution Graph" />
 </div>
 
 ---
@@ -157,9 +157,9 @@ const fernando = {
 
 ---
 <p align="center">
-  <img src="https://media1.tenor.com/m/mCiM7CmGGI4AAAAd/naruto.gif" width="500" alt="Naruto GIF" />
+  <img src="assets/anime-naruto_ascii.gif" width="500" alt="Naruto ASCII" />
 </p>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ferrnd&color=00bfff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=ferrnd&color=a855f7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
