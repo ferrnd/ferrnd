@@ -51,7 +51,7 @@ const fernando = {
 };
 ```
 
-<img align="right" src="assets/sasuke_ascii.gif" width="210" alt="Sasuke ASCII" />
+<img align="right" src="assets/sasuke_ascii.gif" width="300" alt="Sasuke ASCII" />
 
 - 🎓 Studying **Systems Development** at **SENAI** (2025–2026)
 - 🧠 Enthusiast of **Generative AI** & agile methodologies
@@ -115,7 +115,7 @@ const fernando = {
 
 <div align="center">
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ferrnd&theme=transparent&ring=a855f7&fire=c084fc&currStreakLabel=a855f7&hide_border=true" height="180" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ferrnd&theme=transparent&ring=a855f7&fire=c084fc&currStreakLabel=a855f7&currStreakNum=c084fc&sideNums=a855f7&sideLabels=c084fc&dates=9d8ab5&stroke=6b21a8&hide_border=true" height="180" alt="GitHub Streak" />
 
 </div>
 
