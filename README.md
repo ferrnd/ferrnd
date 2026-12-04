@@ -11,7 +11,7 @@
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Fernando+%F0%9F%91%8B;Full+Stack+%26+Mobile+Developer;SENAI+Tech+Student+%F0%9F%8E%93;AI+%26+Automation+Enthusiast+%F0%9F%A4%96;Always+building+something+new+%F0%9F%9A%80;¡Bienvenido+a+mi+perfil!;ようこそ!+%F0%9F%87%AF%F0%9F%87%B5;Добро+пожаловать!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=3500&pause=1000&color=7E22CE&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Fernando+%F0%9F%91%8B;Full+Stack+%26+Mobile+Developer;SENAI+Tech+Student+%F0%9F%8E%93;AI+%26+Automation+Enthusiast+%F0%9F%A4%96;Always+building+something+new+%F0%9F%9A%80;¡Bienvenido+a+mi+perfil!;ようこそ!+%F0%9F%87%AF%F0%9F%87%B5;Добро+пожаловать!" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -51,7 +51,7 @@ const fernando = {
 };
 ```
 
-<img align="right" src="assets/sasuke_ascii.gif" width="300" alt="Sasuke ASCII" />
+<img align="right" src="assets/sasuke_ascii.gif" width="260" alt="Sasuke ASCII" />
 
 - 🎓 Studying **Systems Development** at **SENAI** (2025–2026)
 - 🧠 Enthusiast of **Generative AI** & agile methodologies
@@ -93,7 +93,7 @@ const fernando = {
 
 <p align="left">
   <img src="https://img.shields.io/badge/Generative%20AI-Enthusiast-blueviolet?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-Learning-A855F7?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-Learning-7E22CE?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
 
 ---
@@ -104,7 +104,7 @@ const fernando = {
 
 
 
-  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=ferrnd&show_icons=true&theme=transparent&title_color=a855f7&icon_color=c084fc&text_color=e9d5ff&hide_border=true" height="180" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=ferrnd&show_icons=true&theme=transparent&title_color=7E22CE&icon_color=9333EA&text_color=D8B4FE&hide_border=true" height="180" alt="GitHub Stats" />
 
 
 
@@ -115,20 +115,20 @@ const fernando = {
 
 <div align="center">
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ferrnd&theme=transparent&ring=a855f7&fire=c084fc&currStreakLabel=a855f7&currStreakNum=c084fc&sideNums=a855f7&sideLabels=c084fc&dates=9d8ab5&stroke=6b21a8&hide_border=true" height="180" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ferrnd&theme=transparent&ring=7E22CE&fire=9333EA&currStreakLabel=7E22CE&currStreakNum=9333EA&sideNums=7E22CE&sideLabels=9333EA&dates=9d8ab5&stroke=6b21a8&hide_border=true" height="180" alt="GitHub Streak" />
 
 </div>
 
 <div align="center">
 
- <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=ferrnd&layout=compact&theme=transparent&title_color=a855f7&icon_color=c084fc&text_color=e9d5ff&hide_border=true" height="200" alt="Top Languages" />
+ <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=ferrnd&layout=compact&theme=transparent&title_color=7E22CE&icon_color=9333EA&text_color=D8B4FE&hide_border=true" height="200" alt="Top Languages" />
  
  </div>
 
 ## 📅 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ferrnd&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A855F7&line=A855F7&point=ffffff&area=true&area_color=A855F7" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ferrnd&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=7E22CE&line=7E22CE&point=ffffff&area=true&area_color=7E22CE" alt="Contribution Graph" />
 </div>
 
 ---
@@ -160,6 +160,6 @@ const fernando = {
   <img src="assets/anime-naruto_ascii.gif" width="500" alt="Naruto ASCII" />
 </p>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ferrnd&color=a855f7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=ferrnd&color=7E22CE&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
